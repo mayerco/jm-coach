@@ -20,12 +20,14 @@ Total work time must equal the chosen duration, or fall up to 2 minutes under it
 | Duration | Allowed formats |
 |---|---|
 | 5  | EMOM 5 · Tabata 4:00 + 1:00 max-reps finisher · AMRAP 5 |
-| 10 | EMOM 10 · E2MOM 10 · E3MOM 9 · 2 Tabata blocks w/ 1:00 rest · AMRAP 10 |
-| 20 | EMOM 20 · E2MOM 20 · E3MOM 18 · E4MOM 20 · E5MOM 20 · 4 Tabata blocks w/ 1:00 rests · AMRAP 20 · AMRAP ladder (e.g. 3-4-5 or 4-5-6 min blocks, 1–2 min rest between, reps step up each block) |
+| 10 | EMOM 10 · E2MOM 10 · E3MOM 9 · 2 Tabata blocks w/ 1:00 rest · AMRAP 10 · Rep ladder 10 |
+| 20 | EMOM 20 · E2MOM 20 · E3MOM 18 · E4MOM 20 · E5MOM 20 · 4 Tabata blocks w/ 1:00 rests · AMRAP 20 · AMRAP ladder (e.g. 3-4-5 or 4-5-6 min blocks, 1–2 min rest between, reps step up each block) · Rep ladder 20 |
 
 - EMOM family: 1–5 moves rotating; reps sized so the work takes ~35–45 sec per minute (scale reps up for E2MOM and longer, since there's more time).
 - Tabata: 20s on / 10s off x 8 per block, 2 moves alternating per block.
 - AMRAP: 3–5 moves with fixed reps; repeat for the time.
+- EMOM (1-minute intervals only) may instead be timed: each move is worked for 60 sec, no rest. Show it as "Minute 1: <move> for 60 sec". E2MOM and longer stay rep-based. When EMOM is picked, timed vs. reps is 50/50.
+- Rep ladder: 2–4 moves; start at 2 reps each and climb by 2 (2, 4, 6, 8…) until the time cap. Score = last rung completed. Unilateral moves count per side. Timed (seconds) moves are not used in ladders.
 
 ## Style reference
 She follows "The 20 Minute Marriage" (Ben & Cass) on YouTube: short, physique-focused workouts for busy people, minimal equipment, about 20 minutes. Bias the library and rep schemes toward that style: compound dumbbell/kettlebell moves, moderate-to-heavy loads, steady pace over all-out sprinting. Her favorite workouts are saved as images in `reference/` named `favorite-workout-1`, `favorite-workout-2`, and so on (.png or .jpg). Before building or changing the exercise library or generation rules, look at all of them: they are the strongest guide to her taste in moves, rep schemes and formats. Use them as style references only; never copy their logos, handles or brand names.
@@ -66,6 +68,7 @@ Match the two example images in `reference/` (summary-example-1.png, summary-exa
 - Full-screen view, numbers readable from about 6 feet away.
 - Shows current exercise + reps, next exercise, round/minute count, time left.
 - EMOM family: beep at each interval. Tabata: distinct work/rest colors and sounds. AMRAP: countdown plus a tap-to-count rounds button.
+- Rep ladder: countdown to the cap plus a tap-to-advance rung button showing the current rep count.
 - 3-2-1 countdown beeps (Web Audio, started from the Start tap). Pause/resume. Keep the screen awake (Wake Lock API, fail gracefully).
 
 ## History & favorites
