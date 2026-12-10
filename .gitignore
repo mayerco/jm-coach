@@ -1,0 +1,5 @@
+# Private reference screenshots: never commit
+reference/
+
+# macOS
+.DS_Store
