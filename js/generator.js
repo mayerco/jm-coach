@@ -323,9 +323,18 @@ function eyebrowFor(moves, choices) {
 const listJoin = (parts) =>
   parts.length <= 1 ? parts.join('') : `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`;
 
+// "12 goblet squats", "10 Arnold presses". Leaves names that are already plural or end in a phrase alone.
+const NO_PLURAL = /([^s]s|\))$|\bover\b|\bback$|\bworld$/;
+function plural(name) {
+  if (NO_PLURAL.test(name)) return name;
+  if (/(ss|ch|sh|x)$/.test(name)) return `${name}es`;
+  if (/[^aeiou]y$/.test(name)) return `${name.slice(0, -1)}ies`;
+  return `${name}s`;
+}
+
 function moveText(m) {
   const p = m.prescription;
-  const name = inSentence(m.name);
+  const name = p.reps > 1 ? plural(inSentence(m.name)) : inSentence(m.name);
   const side = m.unilateral ? ' each side' : '';
   if (p.reps) return `${p.reps} ${name}${side}`;
   if (p.seconds) return `${name} for ${p.seconds} sec${side}`;
