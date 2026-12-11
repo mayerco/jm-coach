@@ -1,6 +1,6 @@
 {
-  "name": "Workout Picker",
-  "short_name": "Workouts",
+  "name": "Jen's Workout Picker",
+  "short_name": "Jen's Workouts",
   "description": "Three taps to a ready-to-go HIIT or core workout with a timer.",
   "start_url": "./",
   "scope": "./",
