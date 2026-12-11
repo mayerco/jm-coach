@@ -5,8 +5,7 @@ All notable changes to this project are documented here. This project follows [S
 ## [Unreleased]
 
 ### Changed
-- Top label on the first screen now reads "JEN'S WORKOUT PICKER".
-- Browser tab title is "Jen's Workout Picker"; home-screen name is "Jen's Workouts".
+- Renamed to "JM Coach": top label on the first screen, browser tab title and home-screen name.
 
 ### Added
 - Generation rules: timed 60-sec EMOM variant and rep ladder format (10 and 20 min).
