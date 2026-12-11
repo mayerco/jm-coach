@@ -1,4 +1,4 @@
-# Workout Picker
+# JM Coach
 
 ## Role
 You are the lead developer for a personal workout website. I'm technical and review every change. Build exactly what's described here, and ask before adding scope.
@@ -78,7 +78,7 @@ localStorage only (device-local). Save the last 30 completed workouts; star favo
 - Plain HTML/CSS/JS (ES modules), no build step, no backend, no frameworks, no npm dependencies.
 - Layout: `index.html`, `css/styles.css`, `js/app.js`, `js/generator.js`, `js/timer.js`, `js/storage.js`, `data/exercises.json`, `manifest.json` (so she can add it to her home screen), `tests/generator.test.js`.
 - Must run from GitHub Pages as-is (relative paths only).
-- Working title: "Workout Picker".
+- Working title: "JM Coach".
 
 ## How we work
 - Tests: `node --test tests/` must pass before you call anything done. The generator tests produce 200 workouts per combination (3 durations x 2 types x 2 equipment) and check timing and every generation rule.
