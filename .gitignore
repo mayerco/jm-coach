@@ -3,3 +3,6 @@ reference/
 
 # macOS
 .DS_Store
+
+# Local-only notes
+SETUP-NOTES.md
