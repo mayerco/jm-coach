@@ -143,7 +143,7 @@ function renderResult() {
   $('#result').innerHTML = `
     <header class="topbar">
       <button class="link" data-action="restart">← New</button>
-      <button class="link" data-action="saved">Saved</button>
+      <button class="link" data-action="saved">History</button>
     </header>
     <article class="summary">
       <p class="eyebrow">${esc(w.eyebrow)}</p>
@@ -243,7 +243,7 @@ function renderSaved() {
   $('#saved').innerHTML = `
     <header class="topbar">
       <button class="link" data-action="close-saved">← Back</button>
-      <span class="brand">SAVED</span>
+      <span class="brand">HISTORY</span>
     </header>
     <div class="tabs" role="tablist">
       <button class="tab ${tab === 'recent' ? 'is-on' : ''}" role="tab" aria-selected="${tab === 'recent'}" data-tab="recent">Recent</button>

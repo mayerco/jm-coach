@@ -6,6 +6,7 @@ All notable changes to this project are documented here. This project follows [S
 
 ### Changed
 - Renamed to "JM Coach": top label on the first screen, browser tab title and home-screen name.
+- Renamed the "Saved" button and screen to "History" (still holds both recent workouts and favorites).
 
 ### Added
 - Generation rules: timed 60-sec EMOM variant and rep ladder format (10 and 20 min).
