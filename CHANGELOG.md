@@ -4,6 +4,8 @@ All notable changes to this project are documented here. This project follows [S
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-11
+
 ### Changed
 - Renamed to "JM Coach": top label on the first screen, browser tab title and home-screen name.
 - Renamed the "Saved" button and screen to "History" (still holds both recent workouts and favorites).
